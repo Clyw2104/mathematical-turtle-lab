@@ -1,0 +1,6 @@
+name = "turtle_lab"
+version = "0.1.0"
+defaultTargets = ["TurtleLab"]
+
+[[lean_lib]]
+name = "TurtleLab"
